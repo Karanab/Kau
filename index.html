@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kaushal Kumar | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Particle canvas -->
+  <canvas id="particles"></canvas>
+
+  <header class="header">
+    <h1>Kaushal Kumar</h1>
+    <p>Web Designer • MS Office • Creative</p>
+    <div class="controls">
+      <label>Theme: <input id="themeColor" type="color" value="#00b4d8"></label>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="card about">
+      <h2>About Me</h2>
+      <p>नमस्ते! मैं <strong>Kaushal Kumar</strong>, web designing, MS Word और PowerPoint में कुशल हूँ। आकर्षक वेबसाइट और प्रोजेक्ट्स बनाना मेरी खासियत है।</p>
+      <div class="buttons">
+        <a class="btn" href="tel:+919996826651">📞 Call</a>
+        <a class="btn" href="https://wa.me/+919996826651" target="_blank">💬 WhatsApp</a>
+        <a class="btn" href="mailto:kumarkaushal00800@gmail.com">✉ Email</a>
+        <button id="magicBtn" class="btn special">✨ Magic</button>
+      </div>
+    </section>
+
+    <section class="card skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>MS Word</li>
+        <li>Microsoft PowerPoint</li>
+        <li>Web Designing (HTML / CSS / JavaScript)</li>
+      </ul>
+    </section>
+
+    <section class="card resume">
+      <h2>Resume</h2>
+      <div id="resumeText">
+        <h3>Kaushal Kumar</h3>
+        <p><strong>Phone:</strong> +919996826651 | <strong>Email:</strong> kumarkaushal00800@gmail.com</p>
+        <h4>Objective</h4>
+        <p>Creative web designer & MS Office specialist seeking to build responsive, attractive projects.</p>
+        <h4>Skills</h4>
+        <ul>
+          <li>MS Word — Advanced formatting</li>
+          <li>PowerPoint — Animated presentations</li>
+          <li>Web Design — HTML, CSS, JavaScript</li>
+        </ul>
+      </div>
+      <button id="downloadResume" class="btn">⬇ Download Resume (.txt)</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Kaushal Kumar
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
